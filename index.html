@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    
+    <meta charset="UTF-8">
+	
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+    <meta name="author" content="Bianca Nascimento">
+    <meta 
+        name="description"
+        content="Portfólio da Bianca Nascimento, 
+                desenvolvedor Full Stack especializado em criar experiências 
+                digitais incríveis. Conheça meus projetos e entre em contato."
+    >
+    <meta name="robots" content="index, follow">
+
+    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+
+    <title>Portfólio Generation Brasil</title>
+</head>
+<body>
+    <header>
+        
+        <div class="menu-content">
+
+        <a href="index.html" id="titulo">Portfólio</a>
+
+        <nav>
+            <ul class="menu-list">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+
+        <section id="hero" class="section-container hero-container">
+
+            <article class="hero-content">
+
+                <span>Oie, eu sou a Bianca</span>
+                <h1>Desenvolvedora Full Stack</h1>
+                <p>Gosto de desafios e crio sistemas que resolvem problemas</p>
+
+                <div class="buttons-container">
+                    <a href="#content" class="botao">Entre em Contato</a>
+                    <a href="#about" class="botao-outline">Saiba Mais...</a>
+                </div>
+            </article>
+
+            <figure class="hero-image">
+                <img src="./assets/img/foto_dev_woman.svg"
+                alt="Foto do autor."
+                class="float-animation">
+            </figure>
+
+        </section>
+
+        <section id="about" class="section-container about-container">
+
+            <figure class="about-image">
+                <img src="./assets/img/avatar_dev_woman.svg" alt="Foto do Perfil">
+            </figure>
+            
+            <article class="about-content">
+                <h2>Sobre mim</h2>
+                <p>Desenvolvedora fullstack em transição de carreira, com 5 anos de experiência em desenvolvimento de 
+jogos, com conhecimento em Javascript, node.js e Python, com atuação em projetos com docker, 
+automação e análise de dados e um perfil dinâmico que permite a fácil adaptação a diferentes contextos e 
+projetos. Como desenvolvedora fullstack traz a habilidade em colaborar com diferentes times e 
+desenvolver soluções para web, possibilitando uma visão analítica e boas entregas em ambientes ágeis. 
+                </p>
+
+                <div class="about-buttons-data">
+                    <div class="buttons-container">
+                        <a href="#" target="_blank" class="botao">Github</a>
+                        <a href="https://drive.google.com/file/d/1gWoa-bGJuGw_iE_wtnxvP3zESmk3jqRk/view?usp=sharing" target="_blank" class="botao-outline">Currículo</a>
+                    </div>
+
+                    <div class="data-container">
+                        <div class="data-item">
+                            <span class="data-number">100</span>
+                            <span class="data-label">Seguidores</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="data-number">10</span>
+                            <span class="data-label">Repositórios</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </article>
+
+        </section>
+
+        <section id="projects" class="section-container projects-container">
+            <h2>Meus Projetos</h2>
+
+            <div class="swiper projects-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+
+                        <article class="project-card">
+                            <figure class="project-image">
+                                <img src="./assets/icons/languages/github.svg"
+                                alt="Ícone do Github">
+                            </figure>
+
+                            <div class="project-content">
+                                <h3>Projeto Github</h3>
+                                <p>Projeto Desenvolvido no Github</p>
+
+                                <div class="project-tags">
+                                    <span class="tag">Github</span>
+                                </div>
+
+                                <div class="project-buttons">
+                                    <a href="#" target="_blank" class="botao botao-sm">
+                                        GitHub
+                                    </a>
+                                    <a href="#" target="_blank" class="botao-outline botao-sm">
+                                        Deploy
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+
+                <div class="swipper-pagination"></div>
+            </div>
+
+        </section>
+
+        <section id="contact" class="section-container contact-container">
+
+            <article class="contact-info">
+                <h2>Entre em Contato</h2>
+                <p>Sinta-se à vontade para entrar em contato comigo!</p>
+
+                <div class="social-container">
+                    <a href="#" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <img src="./assets/icons/social/linkedin.svg" alt="Link para o LinkedIn">
+                    </a>
+                    <a href="#" target="_blank" class="social-icon" aria-label="Github">
+                        <img src="./assets/icons/social/github.svg" atl="Link para o GitHub">
+                    </a>
+                    <a href="#" target="_blank" class="social-icon" aria-label="Instagram">
+                        <img src="./assets/icons/social/github.svg" atl="Link para o Instagram">
+                    </a>
+                </div>
+            </article>
+
+            <form id="formulario">
+
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" placeholder="Digite seu nome">
+                <span id="erro-nome"></span>
+
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="text" placeholder="mail@mail.com">
+                <span id="erro-mail"></span>
+
+                <label for="assunto">Assunto</label>
+                <input id="assunto" name="assunto" type="text" placeholder="Digite o assunto da mensagem">
+                <span id="erro-assunto"></span>
+
+                <label for="mensagem">Mensagem</label>
+                <input id="mensagem" name-="mensagem" type="text" placeholder="Escreva a sua mensagem aqui...">
+                <span id="erro-mensagem"></span>
+
+                <button class="botao" type="submit">Enviar Mensagem</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        Desenvolvido por Bianca Nascimento - 2026
+
+    </footer>
+    
+</body>
+</html>

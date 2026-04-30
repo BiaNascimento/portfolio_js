@@ -15,7 +15,10 @@
     <meta name="robots" content="index, follow" />
 
     <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"> 
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -65,46 +68,7 @@
       </section>
 
       <section id="about" class="section-container about-container">
-        <figure class="about-image">
-          <img src="./assets/img/avatar_dev_woman.svg" alt="Foto do Perfil" />
-        </figure>
-
-        <article class="about-content">
-          <h2>Sobre mim</h2>
-          <p>
-            Desenvolvedora fullstack em transição de carreira, com 5 anos de
-            experiência em desenvolvimento de jogos, com conhecimento em
-            Javascript, node.js e Python, com atuação em projetos com docker,
-            automação e análise de dados e um perfil dinâmico que permite a
-            fácil adaptação a diferentes contextos e projetos. Como
-            desenvolvedora fullstack traz a habilidade em colaborar com
-            diferentes times e desenvolver soluções para web, possibilitando uma
-            visão analítica e boas entregas em ambientes ágeis.
-          </p>
-
-          <div class="about-buttons-data">
-            <div class="buttons-container">
-              <a href="#" target="_blank" class="botao">Github</a>
-              <a
-                href="https://drive.google.com/file/d/1gWoa-bGJuGw_iE_wtnxvP3zESmk3jqRk/view?usp=sharing"
-                target="_blank"
-                class="botao-outline"
-                >Currículo</a
-              >
-            </div>
-
-            <div class="data-container">
-              <div class="data-item">
-                <span class="data-number">100</span>
-                <span class="data-label">Seguidores</span>
-              </div>
-              <div class="data-item">
-                <span class="data-number">10</span>
-                <span class="data-label">Repositórios</span>
-              </div>
-            </div>
-          </div>
-        </article>
+        
       </section>
 
       <section id="projects" class="section-container projects-container">
@@ -112,34 +76,7 @@
 
         <div class="swiper projects-swiper">
           <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <article class="project-card">
-                <figure class="project-image">
-                  <img
-                    src="./assets/icons/languages/github.svg"
-                    alt="Ícone do Github"
-                  />
-                </figure>
-
-                <div class="project-content">
-                  <h3>Projeto Github</h3>
-                  <p>Projeto Desenvolvido no Github</p>
-
-                  <div class="project-tags">
-                    <span class="tag">Github</span>
-                  </div>
-
-                  <div class="project-buttons">
-                    <a href="#" target="_blank" class="botao botao-sm">
-                      GitHub
-                    </a>
-                    <a href="#" target="_blank" class="botao-outline botao-sm">
-                      Deploy
-                    </a>
-                  </div>
-                </div>
-              </article>
-            </div>
+            
           </div>
 
           <div class="swiper-button-next"></div>
@@ -186,7 +123,9 @@
           </div>
         </article>
 
-        <form id="formulario">
+        <form id="formulario" action="https://formsubmit.co/b6a9b0e2c74051e4d83ee5db89a818a7" method="POST">
+          <input type="hidden" name="_next" value="https://bianascimento.github.io/portfolio_js/success">
+          <input type="hidden" name="_captcha" value="false">
           <label for="nome">Nome</label>
           <input
             id="nome"
@@ -203,7 +142,7 @@
             type="text"
             placeholder="mail@mail.com"
           />
-          <span id="erro-mail"></span>
+          <span id="erro-email"></span>
 
           <label for="assunto">Assunto</label>
           <input
@@ -229,5 +168,11 @@
     </main>
 
     <footer>Desenvolvido por Bianca Nascimento - 2026</footer>
+
+    <!-- SWIPER JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Script JavaScript-->
+    <script src="assets/js/script.js"></script>
+    
   </body>
 </html>

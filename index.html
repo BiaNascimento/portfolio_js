@@ -60,9 +60,9 @@
 
         <figure class="hero-image">
           <img
-            src="./assets/img/foto_dev_woman.svg"
+            src="./assets/img/octocat.png"
             alt="Foto do autor."
-            class="float-animation"
+            
           />
         </figure>
       </section>
@@ -93,7 +93,7 @@
 
           <div class="social-container">
             <a
-              href="#"
+              href="linkedin.com/in/biancanascimento07/"
               target="_blank"
               class="social-icon"
               aria-label="LinkedIn"
@@ -103,21 +103,10 @@
                 alt="Link para o LinkedIn"
               />
             </a>
-            <a href="#" target="_blank" class="social-icon" aria-label="Github">
+            <a href="https://github.com/BiaNascimento" target="_blank" class="social-icon" aria-label="Github">
               <img
                 src="./assets/icons/social/github.svg"
                 atl="Link para o GitHub"
-              />
-            </a>
-            <a
-              href="#"
-              target="_blank"
-              class="social-icon"
-              aria-label="Instagram"
-            >
-              <img
-                src="./assets/icons/social/github.svg"
-                atl="Link para o Instagram"
               />
             </a>
           </div>
@@ -126,41 +115,21 @@
         <form id="formulario" action="https://formsubmit.co/b6a9b0e2c74051e4d83ee5db89a818a7" method="POST">
           <input type="hidden" name="_next" value="https://bianascimento.github.io/portfolio_js/success">
           <input type="hidden" name="_captcha" value="false">
-          <label for="nome">Nome</label>
-          <input
-            id="nome"
-            name="nome"
-            type="text"
-            placeholder="Digite seu nome"
-          />
-          <span id="erro-nome"></span>
+           <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" placeholder="Digite o seu nome completo">
+                <span id="erro-nome"></span>
 
-          <label for="email">E-mail</label>
-          <input
-            id="email"
-            name="email"
-            type="text"
-            placeholder="mail@mail.com"
-          />
-          <span id="erro-email"></span>
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="text" placeholder="Digite o seu e-mail">
+                <span id="erro-email"></span>
 
-          <label for="assunto">Assunto</label>
-          <input
-            id="assunto"
-            name="assunto"
-            type="text"
-            placeholder="Digite o assunto da mensagem"
-          />
-          <span id="erro-assunto"></span>
+                <label for="assunto">Assunto</label>
+                <input id="assunto" name="assunto" type="text" placeholder="Digite o assunto da mensagem">
+                <span id="erro-assunto"></span>
 
-          <label for="mensagem">Mensagem</label>
-          <input
-            id="mensagem"
-            name-="mensagem"
-            type="text"
-            placeholder="Escreva a sua mensagem aqui..."
-          />
-          <span id="erro-mensagem"></span>
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Escreva a sua mensagem aqui..."></textarea>
+                <span id="erro-mensagem"></span>
 
           <button class="botao" type="submit">Enviar Mensagem</button>
         </form>
